@@ -34,7 +34,6 @@ public class PlaybackService extends MediaSessionService {
         AudioAttributes attributes = new AudioAttributes.Builder()
                 .setUsage(C.USAGE_MEDIA)
                 .setContentType(C.AUDIO_CONTENT_TYPE_MUSIC)
-                .setHandleAudioFocus(handleFocus)
                 .build();
 
         player = new ExoPlayer.Builder(this)
