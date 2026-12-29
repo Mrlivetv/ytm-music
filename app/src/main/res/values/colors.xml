@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+    <color name="ytm_red">#FFFF1A1A</color>
+    <color name="ytm_red_dark">#FF7A0A0A</color>
+    <color name="bg">#FF0A0A0A</color>
+    <color name="surface">#FF161616</color>
+    <color name="surface_variant">#FF242424</color>
+    <color name="text_secondary">#FFB3B3B3</color>
+    <color name="hint">#FF7A7A7A</color>
+    <color name="stroke">#FF333333</color>
+    <color name="green">#FF2ECC71</color>
+    <color name="icon_bg">#FF000000</color>
+</resources>

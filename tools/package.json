@@ -1,0 +1,11 @@
+{
+  "name": "ytm-icon-generator",
+  "private": true,
+  "description": "Pure-JS generator for YTM's logo and launcher icons",
+  "scripts": {
+    "icons": "node gen_icons.js"
+  },
+  "dependencies": {
+    "pngjs": "7.0.0"
+  }
+}
